@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abduhalil Mebel — mebel yig'ish, yechish va ko'chirish xizmati | Toshkent</title>
+<meta name="description" content="Toshkentda mebel yig'ish-yechish, kvartira va ofis ko'chirish, pianino tashish, o'rnatish va ta'mirlash xizmatlari. 15 yillik tajriba. Qo'ng'iroq qiling: +998 94 677 04 06.">
+<meta name="theme-color" content="#FAF6F0">
+<meta property="og:title" content="Abduhalil Mebel — mebel yig'ish va ko'chirish xizmati">
+<meta property="og:description" content="Toshkent bo'ylab mebel sborka-razborka, ko'chirish va pianino tashish. 15 yillik tajriba.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uz_UZ">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23C76F3B'/%3E%3Cpath d='M8 22V12h16v10M6 12h20M11 22v3M21 22v3' stroke='%23FAF6F0' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FAF6F0; --ink:#241C15; --muted:#6B5F52;
+    --accent:#C76F3B; --accent-dark:#A85A2E;
+    --line:rgba(36,28,21,.1); --white:#fff;
+    --serif:'Fraunces',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{margin:0;font-weight:600;line-height:1.15}
+  h1,h2{font-family:var(--serif)}
+  p{margin:0}
+  a{color:inherit;text-decoration:none}
+  svg{display:block}
+  .wrap{max-width:1140px;margin:0 auto;padding-inline:40px}
+  section{padding-block:104px}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;z-index:100}
+  .skip:focus{left:8px}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+  /* Tugmalar */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:16px 28px;font:700 16px var(--sans);cursor:pointer;border:2px solid transparent;transition:background .2s,color .2s,transform .1s}
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--accent);color:var(--bg)}
+  .btn-primary:hover{background:var(--accent-dark)}
+  .btn-outline{border-color:var(--ink)}
+  .btn-outline:hover{background:var(--ink);color:var(--bg)}
+  .btn-light{border-color:var(--bg);color:var(--bg)}
+  .btn-light:hover{background:var(--bg);color:var(--ink)}
+  .btn-sm{padding:11px 20px;font-size:14px}
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:14px}
+  .lead{color:var(--muted);font-size:18px}
+
+  /* 1. HEADER */
+  header{position:sticky;top:0;z-index:20;background:rgba(250,246,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .head{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo-mark{width:42px;height:42px;border-radius:11px;background:var(--accent);display:grid;place-items:center;flex-shrink:0}
+  .logo b{display:block;font:600 21px/1.1 var(--serif)}
+  .logo small{display:block;font-size:12px;color:var(--muted)}
+
+  /* 2. HERO */
+  .hero{padding-block:88px 104px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center}
+  .hero h1{font-size:clamp(36px,5vw,56px);letter-spacing:-.5px;margin-bottom:22px}
+  .hero .lead{max-width:520px;margin-bottom:34px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap}
+  .facts{display:flex;gap:40px;flex-wrap:wrap;margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+  .facts b{display:block;font:600 28px var(--serif)}
+  .facts span{font-size:13px;color:var(--muted)}
+  .art{background:#EFE3D2;border-radius:32px;aspect-ratio:1/1;max-width:460px;width:100%;margin-inline:auto;display:grid;place-items:center;padding:6%}
+  .art svg{width:100%;height:auto}
+
+  /* 3. XIZMATLAR */
+  .band{background:var(--white);border-block:1px solid var(--line)}
+  .head-block{max-width:620px;margin-bottom:56px}
+  h2{font-size:clamp(30px,4vw,40px)}
+  .head-block h2{margin-bottom:14px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none;margin:0;padding:0}
+  .card{background:var(--bg);border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:14px}
+  .ico{width:50px;height:50px;border-radius:14px;background:rgba(199,111,59,.14);color:var(--accent-dark);display:grid;place-items:center}
+  .card h3{font:700 19px var(--sans)}
+  .card p{color:var(--muted);font-size:15px}
+
+  /* 4. JARAYON */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;list-style:none;margin:0;padding:0;counter-reset:s}
+  .steps li{position:relative;padding-top:8px}
+  .steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--bg);font:600 18px var(--serif);margin-bottom:18px}
+  .steps li:not(:last-child)::after{content:"";position:absolute;top:30px;left:60px;right:-16px;border-top:2px dashed rgba(36,28,21,.2)}
+  .steps h3{font:700 17px var(--sans);margin-bottom:8px}
+  .steps p{color:var(--muted);font-size:15px}
+
+  /* 5. NARXLAR */
+  .price-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+  .price-top p{color:var(--muted);max-width:540px;margin-top:12px}
+  .prices{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+  .prices li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 28px}
+  .prices li+li{border-top:1px solid var(--line)}
+  .prices span:first-child{font-weight:600}
+  .prices span:last-child{color:var(--accent-dark);font-weight:700;white-space:nowrap}
+  .note{font-size:14px;color:var(--muted);margin-top:18px}
+
+  /* 6. BOG'LANISH */
+  .contact{background:var(--ink);color:var(--bg)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .contact h2{margin-bottom:16px}
+  .contact .lead{color:rgba(250,246,240,.72);margin-bottom:32px}
+  .info{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+  .info li{display:flex;gap:14px;align-items:center}
+  .info svg{color:var(--accent);flex-shrink:0}
+  .call-card{background:var(--bg);color:var(--ink);border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:18px}
+  .call-card small{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--muted)}
+  .call-card .num{font:600 clamp(28px,4vw,38px)/1.1 var(--serif);white-space:nowrap}
+
+  /* 7. FOOTER */
+  footer{padding-block:28px;font-size:14px;color:var(--muted)}
+  .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  /* Responsive */
+  @media (max-width:960px){
+    .hero-grid,.contact-grid{grid-template-columns:1fr;gap:48px}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr);gap:40px 32px}
+    .steps li::after{display:none}
+  }
+  @media (max-width:640px){
+    .wrap{padding-inline:20px}
+    section{padding-block:72px}
+    .hero{padding-block:48px 72px}
+    .head{height:68px}
+    .head .btn span{display:none}
+    .logo small{display:none}
+    .cards,.steps{grid-template-columns:1fr}
+    .cta .btn,.price-top .btn,.call-card .btn{width:100%}
+    .facts{gap:24px}
+    .prices li{padding:18px 20px;flex-direction:column;align-items:flex-start;gap:4px}
+    .call-card{padding:28px 24px}
+    .foot{flex-direction:column}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+  /* GALEREYA (rasm bo'lmasa bo'lim yashirin turadi) */
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:0;padding:0;list-style:none}
+  .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block;background:#EFE3D2}
+  [hidden]{display:none!important}
+  /* Mobil qo'ng'iroq paneli */
+  .callbar{display:none}
+  @media (max-width:640px){
+    .gallery{grid-template-columns:repeat(2,1fr);gap:12px}
+    .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(250,246,240,.96);border-top:1px solid var(--line)}
+    .callbar .btn{width:100%}
+    footer{padding-bottom:88px}
+  }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Abduhalil Mebel","description":"Mebel yig'ish-yechish, kvartira va ofis ko'chirish, pianino tashish, o'rnatish va ta'mirlash xizmatlari.","telephone":"+998946770406","areaServed":"Toshkent","address":{"@type":"PostalAddress","addressLocality":"Toshkent","addressRegion":"Yunusobod tumani","addressCountry":"UZ"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Asosiy mazmunga o'tish</a>
+
+<!-- ===== 1. HEADER (sticky) ===== -->
+<header>
+  <div class="wrap head">
+    <a class="logo" href="#top" aria-label="Abduhalil Mebel — bosh sahifa">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FAF6F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18V9h14v9M3 9h18M8 18v2M16 18v2M10 13h4"/></svg>
+      </span>
+      <span><b>Abduhalil Mebel</b><small>Yig'ish · Ko'chirish · Ta'mirlash</small></span>
+    </a>
+    <a class="btn btn-primary btn-sm" href="tel:+998946770406">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Qo'ng'iroq qilish <span>&nbsp;· +998 94 677 04 06</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===== 2. HERO ===== -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Toshkent bo'ylab · 15 yillik tajriba</p>
+      <h1>Mebel yig'ish, yechish va manzildan-manzilga ko'chirish</h1>
+      <p class="lead">Shkaf, divan, karavot, oshxona garnituri sborka-razborka, kvartira va ofis ko'chirish, pianino tashish — tez, ehtiyotkor, narxi oldindan kelishiladi.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="tel:+998946770406">Qo'ng'iroq qilish</a>
+        <a class="btn btn-outline" href="https://t.me/+998946770406" target="_blank" rel="noopener">Telegram orqali yozish</a>
+      </div>
+      <div class="facts">
+        <div><b>15 yil</b><span>soha tajribasi</span></div>
+        <div><b>Har kuni</b><span>qabul va yetkazish</span></div>
+        <div><b>Toshkent</b><span>bo'ylab xizmat</span></div>
+      </div>
+    </div>
+    <!-- Yog'och mebel SVG illyustratsiyasi -->
+    <div class="art">
+      <svg viewBox="0 0 400 400" role="img" aria-label="Yog'och shkaf, stol va yuk qutilarining chizma tasviri" fill="none" stroke="#241C15" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="30" y1="350" x2="370" y2="350"/>
+        <!-- shkaf -->
+        <rect x="50" y="60" width="130" height="290" rx="4" fill="#C76F3B" fill-opacity=".85"/>
+        <line x1="115" y1="60" x2="115" y2="350"/>
+        <rect x="58" y="68" width="49" height="130" rx="2" stroke-width="2"/>
+        <rect x="123" y="68" width="49" height="130" rx="2" stroke-width="2"/>
+        <rect x="58" y="210" width="49" height="130" rx="2" stroke-width="2"/>
+        <rect x="123" y="210" width="49" height="130" rx="2" stroke-width="2"/>
+        <circle cx="100" cy="270" r="3.5" fill="#241C15"/><circle cx="130" cy="270" r="3.5" fill="#241C15"/>
+        <!-- stol -->
+        <rect x="205" y="240" width="130" height="14" rx="3" fill="#FAF6F0"/>
+        <line x1="217" y1="254" x2="217" y2="350"/><line x1="323" y1="254" x2="323" y2="350"/>
+        <line x1="217" y1="290" x2="323" y2="290" stroke-width="2"/>
+        <!-- qutilar -->
+        <rect x="210" y="170" width="70" height="70" rx="3" fill="#FAF6F0"/>
+        <path d="M210 195h70M245 170v25" stroke-width="2"/>
+        <rect x="285" y="195" width="45" height="45" rx="3" fill="#C76F3B" fill-opacity=".85"/>
+        <path d="M285 212h45" stroke-width="2"/>
+        <!-- vint va kalit -->
+        <g transform="translate(250 100) rotate(-20)"><circle cx="0" cy="0" r="14" fill="#FAF6F0"/><path d="M-7 0h14M0 -7v14" stroke-width="2"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. XIZMATLAR ===== -->
+<section class="band" id="xizmatlar">
+  <div class="wrap">
+    <div class="head-block">
+      <p class="eyebrow">Xizmatlar</p>
+      <h2>Mebel bilan bog'liq barcha ishlar bir joyda</h2>
+    </div>
+    <ul class="cards">
+      <li class="card">
+        <div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+        <h3>Mebel yig'ish va yechish</h3>
+        <p>Shkaf, karavot, divan, oshxona garniturini tez va ehtiyotkorlik bilan yig'ib yoki yechib beramiz.</p>
+      </li>
+      <li class="card">
+        <div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h3.5a1 1 0 0 1 .9.56L22 12v4a1 1 0 0 1-1 1h-1"/><circle cx="6.5" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg></div>
+        <h3>Kvartira va ofis ko'chirish</h3>
+        <p>Gazel va gruzchiklar bilan to'liq ko'chirish xizmati — qavatingizdan qat'i nazar.</p>
+      </li>
+      <li class="card">
+        <div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="1"/><path d="M6 7v10M10 7v6M14 7v6M18 7v10"/></svg></div>
+        <h3>Pianino va og'ir yuk tashish</h3>
+        <p>Pianino, seyf va boshqa og'ir buyumlarni xavfsiz tashish uchun kerakli moslamalar bilan boramiz.</p>
+      </li>
+      <li class="card">
+        <div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l9-9M14 4l6 6M12 6l6 6-3 3-6-6z"/></svg></div>
+        <h3>O'rnatish va ta'mirlash</h3>
+        <p>Yangi mebelni o'rnatish, bo'shab qolgan mebelni mustahkamlash va kichik ta'mirlash ishlari.</p>
+      </li>
+      <li class="card">
+        <div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></svg></div>
+        <h3>Qadoqlash va upakovka</h3>
+        <p>Idish-tovoq, texnika va mayda buyumlarni ko'chirishdan oldin xavfsiz o'rab-joylaymiz.</p>
+      </li>
+      <li class="card">
+        <div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg></div>
+        <h3>Eski mebelni olib ketish</h3>
+        <p>Keraksiz eski mebellarni demontaj qilib, uydan olib chiqib ketamiz.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== GALEREYA: images/ish-1.jpg ... ish-8.jpg qo'ysangiz avtomatik chiqadi ===== -->
+<section id="ishlar" hidden>
+  <div class="wrap">
+    <div class="head-block">
+      <p class="eyebrow">Ishlarimiz</p>
+      <h2>Bajargan ishlarimizdan namunalar</h2>
+    </div>
+    <ul class="gallery" id="gallery"></ul>
+  </div>
+</section>
+
+<!-- ===== 4. ISH QANDAY BOSHLANADI ===== -->
+<section id="jarayon">
+  <div class="wrap">
+    <div class="head-block">
+      <p class="eyebrow">Jarayon</p>
+      <h2>Ish qanday boshlanadi?</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Qo'ng'iroq qiling</h3><p>Telefon yoki Telegram orqali ishingizni qisqacha aytib bering.</p></li>
+      <li><h3>Narx kelishiladi</h3><p>Ish hajmi va manzilga qarab narx oldindan aniq aytiladi.</p></li>
+      <li><h3>Belgilangan vaqtda kelamiz</h3><p>Sizga qulay vaqtda kerakli asbob-uskunalar bilan yetib boramiz.</p></li>
+      <li><h3>Sifatli bajaramiz</h3><p>Ishni ehtiyotkorlik bilan, kelishilgan muddatda yakunlaymiz.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== 5. NARXLAR (qiymatlarni o'zingiz to'ldiring: [NARX]) ===== -->
+<section class="band" id="narxlar">
+  <div class="wrap">
+    <div class="price-top">
+      <div>
+        <p class="eyebrow">Narxlar</p>
+        <h2>Narx ish hajmiga qarab belgilanadi</h2>
+        <p>Yakuniy narx ish hajmi, qavat va masofaga bog'liq. Qo'ng'iroq qiling — maslahat beramiz va narxni oldindan kelishamiz.</p>
+      </div>
+      <a class="btn btn-primary" href="tel:+998946770406">Narx so'rash</a>
+    </div>
+    <ul class="prices">
+      <li><span>Shkaf / karavot yig'ish-yechish</span><span>[NARX] so'mdan</span></li>
+      <li><span>1 xonali kvartira ko'chirish</span><span>[NARX] so'mdan</span></li>
+      <li><span>Pianino tashish</span><span>Kelishuv asosida</span></li>
+      <li><span>Mebel o'rnatish / ta'mirlash</span><span>[NARX] so'mdan</span></li>
+    </ul>
+    <p class="note">Ko'rsatilgan narxlar boshlang'ich; aniq summa ish ko'rilgach kelishiladi.</p>
+  </div>
+</section>
+
+<!-- ===== 6. BOG'LANISH ===== -->
+<section class="contact" id="boglanish">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow" style="color:#E3A27C">Bog'lanish</p>
+      <h2>Bugunoq bog'laning</h2>
+      <p class="lead">Abduhalil va jamoasi Toshkent bo'ylab mebel yig'ish, yechish va ko'chirish xizmatlarini ko'rsatadi.</p>
+      <ul class="info">
+        <li>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Toshkent shahri, Yunusobod tumani</span>
+        </li>
+        <li>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <span>Har kuni, [ISH VAQTI]</span>
+        </li>
+      </ul>
+    </div>
+    <div class="call-card">
+      <small>TELEFON</small>
+      <a class="num" href="tel:+998946770406">+998 94 677 04 06</a>
+      <a class="btn btn-primary" href="tel:+998946770406">Hoziroq qo'ng'iroq qilish</a>
+      <a class="btn btn-outline" href="https://t.me/+998946770406" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== 7. FOOTER ===== -->
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> Abduhalil Mebel · Toshkent</span>
+    <a href="tel:+998946770406">+998 94 677 04 06</a>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-primary" href="tel:+998946770406">Qo'ng'iroq qilish</a></div>
+<script>
+  // Galereya: images/ish-1.jpg ... ish-8.jpg mavjud bo'lsa ko'rsatiladi
+  (function(){
+    var box=document.getElementById("gallery"),sec=document.getElementById("ishlar");
+    for(var i=1;i<=8;i++){(function(n){
+      var im=new Image();im.loading="lazy";im.alt="Bajarilgan ish namunasi "+n;
+      im.onload=function(){var li=document.createElement("li");li.appendChild(im);box.appendChild(li);sec.hidden=false};
+      im.src="images/ish-"+n+".jpg";
+    })(i)}
+  })();
+  // Footerdagi yilni avtomatik yangilash
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
